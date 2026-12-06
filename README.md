@@ -4,7 +4,7 @@
   <img src="assets/banner-dark.png" alt="Anna Firica" width="100%">
 </picture>
 
-Data Science and Cognitive Science double major at The University of Texas at Dallas.
+Bachelor of Science candidate in Data Science and Cognitive Science at The University of Texas at Dallas.
 
 <h3><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-currently-dark.png">
