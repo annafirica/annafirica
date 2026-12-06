@@ -71,10 +71,6 @@ Logistic-regression decoding across 2,016 pairwise category comparisons. Decodin
 <img src="https://img.shields.io/badge/Docker-141110?style=flat-square&logo=docker&logoColor=ECE4D8" alt="Docker">
 </p>
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=annafirica&show_icons=true&hide_border=true&bg_color=141110&title_color=ECE4D8&text_color=9C8C7C&icon_color=9C8C7C" alt="GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=annafirica&layout=compact&hide_border=true&bg_color=141110&title_color=ECE4D8&text_color=9C8C7C" alt="Top languages" height="165">
-</p>
 
 <h3><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-education-dark.png">
