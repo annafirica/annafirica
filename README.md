@@ -1,51 +1,44 @@
-## Hi, I'm Anna
+<img src="assets/banner.png" alt="Anna Firica" width="100%">
 
-**Data Science & Cognitive Science @ UT Dallas · Pivoting into Machine Learning & AI Research**
+Data Science and Cognitive Science student at The University of Texas at Dallas. I build machine learning models for neural data, design evaluations that hold up to scrutiny, and engineer the data systems underneath both.
 
----
+### Now
 
-## ⏤ About Me ⏤
- 
-I'm a data science student with close to five years of hands-on experience in financial data management and systems development, now channeling that analytical foundation toward machine learning, particularly at the intersection of **neuroscience and AI**.
- 
-My academic background in cognitive science shapes how I think about models: not just as statistical tools, but as systems that can reflect, and help us understand, how the brain processes information. My current research project classifies neurophysiological states from EEG topographical maps using CNNs, with planned cross-subject generalization experiments and Grad-CAM saliency analysis to validate neuroscientific theory.
- 
-Outside of ML research, I'm working on production-grade systems, including a full-stack PostgreSQL database with PostGIS geospatial queries, RBAC, and an automated API integration pipeline for a small business.
- 
----
- 
-## ⏤ Current Focus ⏤
- 
-- **EEG + CNN Classification** — Which CNN architecture most accurately classifies neurophysiological states from EEG topomaps? *(active research)*
-- **Cross-subject generalization** — Can a model trained on one subject's topomaps classify another's cognitive states?
-- **Grad-CAM saliency mapping** — Do activation maps align with frontal/parietal regions predicted by cognitive neuroscience theory?
+- Undergraduate Research Assistant, **Gu Lab** (Neurobiology of Basal Ganglia Function and Dysfunction), UT Dallas: analysis pipelines for home-cage operant behavior and miniscope calcium imaging
+- Co-led the MitoPark poster; recipient of the **SPUR Award** (2026)
 
----
- 
-## ⏤ Tech Stack ⏤
- 
-**Languages**  
-Python · R · SQL · C++ · Java
- 
-**Machine Learning & Data**  
-Keras · TensorFlow · Scikit-learn · NLP · Neural Networks · CNNs · Feature Engineering · Statistical Modeling
- 
-**Databases & Backend**  
-PostgreSQL · PostGIS · FastAPI · RESTful API Design · RBAC · Database Normalization
- 
-**Data Analysis & Visualization**  
-Pandas · NumPy · ggplot2 · Matplotlib · Excel · Google Workspace
- 
-**Tools & Platforms**  
-Git · GitHub · QuickBooks · Google Search Console · APScheduler · Mailchimp API · Google Maps Geocoding API
- 
----
+### Selected work
 
-## ⏤ Let's Connect ⏤
+<!-- To link a project, wrap its title: **[Neural Cartography](https://github.com/annafirica/REPO-NAME)** -->
 
-- ➤ [LinkedIn](www.linkedin.com/in/annafirica)
-- ➤ annafirica@gmail.com
+**Neural Cartography** &nbsp;·&nbsp; *in progress*<br>
+Does a topography-aware CNN's advantage depend on EEG electrode density? A subsampled-SEED density ladder (62 → 32 → 17 → 9 channels) benchmarks a channel-band MLP, TopoNet, and ResNet-18, with the density × architecture interaction as the reported result.
 
----
- 
-*Open to Data Scientist, ML Engineer, and AI Research roles — especially where cognitive science and machine learning meet.*
+**Does molecular imaging earn its cost?** &nbsp;·&nbsp; *in progress*<br>
+Quantifying the marginal predictive value of PET over structural MRI and cognitive measures for progression from mild cognitive impairment. ADNI as the primary cohort, OASIS-3 for external validation.
+
+**Retail data platform, The Benefit Store** &nbsp;·&nbsp; *backend in progress*<br>
+PostgreSQL and FastAPI backend for an office furniture retailer: a 30+ table schema across eight domains, with PostGIS, JSONB audit logging, and role-based access control. Inventory pairs category-level SKUs with serial numbers for high-value items, and price tags are generated at intake. Also redesigned [thebenefitstore.org](https://thebenefitstore.org), with SEO, structured data, analytics, and a waitlist backed by Google Sheets.
+
+**Algorithmic trading system** &nbsp;·&nbsp; *in progress*<br>
+A personal equity trading system built evaluation-first: no strategy is trusted until it survives rigorous testing.
+
+### Research
+
+**Time-resolved EEG decoding of visual categories**<br>
+Logistic-regression decoding across 2,016 pairwise category comparisons. Decoding peaked at 110–120 ms after stimulus onset, and the results reflected semantic category structure.
+
+### Toolkit
+
+**Languages** &nbsp; Python · R · SQL · Java · C++<br>
+**Modeling** &nbsp; scikit-learn · Keras · MNE<br>
+**Data systems** &nbsp; PostgreSQL · PostGIS · FastAPI · Hadoop MapReduce · Spark Structured Streaming · Docker
+
+### Education
+
+**The University of Texas at Dallas**, B.S., expected 2027<br>
+Double major in Data Science and Cognitive Science (concentrations in Psychology and AI/Computational Modeling)
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/annafirica) &nbsp;·&nbsp; [annafirica@gmail.com](mailto:annafirica@gmail.com)
