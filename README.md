@@ -1,4 +1,8 @@
-<img src="assets/banner.png" alt="Anna Firica" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img src="assets/banner-dark.png" alt="Anna Firica" width="100%">
+</picture>
 
 Data Science and Cognitive Science student at The University of Texas at Dallas. I build machine learning models for neural data, design evaluations that hold up to scrutiny, and engineer the data systems underneath both.
 
