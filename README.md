@@ -39,7 +39,7 @@ PostgreSQL and FastAPI backend for an office furniture retailer: a 30+ table sch
 </picture></h3>
 
 
-**Time-resolved EEG decoding of visual categories**<br>
+**[Time-resolved EEG decoding of visual categories](https://github.com/annafirica/eeg-image-pair-decoding)**<br>
 Logistic-regression decoding across 2,016 pairwise category comparisons. Decoding peaked at 110–120 ms after stimulus onset, and the results reflected semantic category structure.
 
 <h3><picture>
