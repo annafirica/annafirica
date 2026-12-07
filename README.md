@@ -32,9 +32,6 @@ Does a topography-aware CNN's advantage depend on EEG electrode density? A subsa
 **Retail data platform, The Benefit Store** &nbsp;·&nbsp; *backend in progress*<br>
 PostgreSQL and FastAPI backend for an office furniture retailer: a 30+ table schema across eight domains, with PostGIS, JSONB audit logging, and role-based access control. Inventory pairs category-level SKUs with serial numbers for high-value items, and price tags are generated at intake. Also redesigned [thebenefitstore.org](https://thebenefitstore.org), with SEO, structured data, analytics, and a waitlist backed by Google Sheets.
 
-**Algorithmic trading system** &nbsp;·&nbsp; *in progress*<br>
-A personal equity trading system built evaluation-first: no strategy is trusted until it survives rigorous testing.
-
 <h3><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-research-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/h-research-light.png">
