@@ -24,15 +24,19 @@ Bachelor of Science candidate in Data Science and Cognitive Science at The Unive
 
 
 [Does molecular imaging earn its cost?](https://github.com/annafirica/pet-marginal-value-mci)
+
 Quantifying the marginal predictive value of PET over structural MRI and cognitive measures for progression from mild cognitive impairment. ADNI as the primary cohort, OASIS-3 for external validation.
 
 [Live news entity tracking](https://github.com/annafirica/finnhub-streaming-ner)  ·  team project
+
 Live Finnhub financial news flows through Kafka into Spark Structured Streaming, where spaCy extracts named entities and keeps running counts for a Kibana dashboard. A second streaming query sorts each article into World, Sports, Business or Sci/Tech with a Spark MLlib model trained on AG News. Built with two teammates for CS 4371; I built the entity-count stream and the live classification query.
 
 Retail data platform, The Benefit Store  ·  database in progress
+
 A from-scratch operations database to replace an office furniture store's paper intake, pricing, sales and delivery records. The normalized PostgreSQL/PostGIS schema has 45 tables across seven domains and 71 foreign keys, with an append-only inventory ledger and effective-dated business rules, so past transactions keep the tax rates, fees and prices in effect at the time. Items get category-level SKUs, serial numbers for high-value pieces, and price tags generated at intake. Reporting runs on a star schema of three fact tables (sales, intake, delivery trips), including per-trip delivery margins. The schema is validated in a test PostgreSQL instance; the FastAPI and React app is in progress. Also redesigned [thebenefitstore.org](https://thebenefitstore.org/), with SEO, structured data, analytics, and a waitlist backed by Google Sheets.
 
 Neural Cartography  ·  in progress
+
 Does a topography-aware CNN's advantage depend on EEG electrode density? A subsampled-SEED density ladder (62 → 32 → 17 → 9 channels) benchmarks a channel-band MLP, TopoNet, and ResNet-18, with the density × architecture interaction as the reported result.
 
 <h3><picture>
